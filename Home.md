@@ -10,4 +10,4 @@ Welcome to the NET-330 wiki!
 
 * [[Lab 8-1]]
 
-*[[Lab 9-2]]
+* [[Lab 9-2]]
