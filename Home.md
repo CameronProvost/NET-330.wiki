@@ -7,3 +7,7 @@ Welcome to the NET-330 wiki!
 * [[Lab 4-1]]
 
 * [[Lab 5-1 Network in PT]]
+
+* [[Lab 8-1]]
+
+*[[Lab 9-2]]
