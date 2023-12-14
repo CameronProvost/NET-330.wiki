@@ -8,6 +8,8 @@ Welcome to the NET-330 wiki!
 
 * [[Lab 5-1 Network in PT]]
 
+* [[Lab 5-2 NAT PAT]]
+
 * [[Lab 8-1]]
 
 * [[Lab 9-2]]
