@@ -1,16 +1,16 @@
-*** Enter User EXEC Mode:**
+** Enter User EXEC Mode:**
 
 Type enable to enter privileged EXEC mode.
 You'll see the prompt change from > to #, indicating you are in privileged EXEC mode.
 
 
-* Enter Global Configuration Mode:
+Enter Global Configuration Mode:
 
 Type configure terminal or conf t to enter global configuration mode.
 The prompt will change to (config)# indicating you are in global configuration mode.
 
 
-*** Creating VLANs on a Switch:**
+** Creating VLANs on a Switch:**
 Enter Global Configuration Mode:
 
 Type configure terminal to enter global configuration mode.
@@ -27,7 +27,7 @@ Verify VLAN Configuration:
 
 Type show vlan to check the VLANs you've created.
 
-*** Setting Access and Trunk Ports on a Switch:**
+** Setting Access and Trunk Ports on a Switch:**
 Enter Interface Configuration Mode:
 
 Type interface <interface_type> <interface_number> to enter interface configuration mode.
@@ -48,7 +48,7 @@ Specify Allowed VLANs for Trunk Port:
 
 Type switchport trunk allowed vlan <vlan_list> to specify the allowed VLANs on the trunk.
 
-***Configure Interfaces in Ranges:**
+**Configure Interfaces in Ranges:**
 Enter Global Configuration Mode:
 
 Type configure terminal to enter global configuration mode.
